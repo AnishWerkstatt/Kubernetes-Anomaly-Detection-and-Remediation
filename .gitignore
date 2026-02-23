@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.Python
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+venv_rag/
+.venv/
+backend/.venv/
+backend/venv_rag/
+
+# Python Distribution / Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# Frontend Build Output
+.next/
+out/
+frontend/.next/
+frontend/out/
+frontend/dist/
+
+# Logs
+*.log
+backend/logs/
+backend/*.log
+frontend/*.log
+
+# Data and Models (generated/temporary)
+backend/data/*.csv
+backend/data/*.json
+backend/data/chroma_db/
+backend/models/*.pkl
+backend/models/*.h5
+backend/data/pod_metrics.csv
+backend/data/dataSynthetic.csv
+public/data/dataSynthetic.csv
+
+# Environment Variables
+.env
+.env.*
+.flaskenv
+backend/.env
+frontend/.env
+
+# IDE and OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Temporary Files
+*.tmp
+*.bak
+.thumbnails/
+
+# Kubernetes Specific
+*.k8s.yaml
+*.kubeconfig
+
+# AI/ML Tools
+.trae/
+.qodo/
+
+# Kiro IDE Files
+.kiro/
+.cursor/
+
+# Legacy k8s directory (to be removed)
+k8s/logs/
+k8s/data/
+k8s/__pycache__/
+k8s/src/__pycache__/
+k8s/src/agents/__pycache__/
+k8s/models/__pycache__/
+k8s/kubescape/backend/__pycache__/
+k8s/kubescape/node_modules/
+k8s/kubescape/.next/
+k8s/kubescape/backend/.env
+
+# Lock files (uncomment if you want to ignore them)
+# package-lock.json
+# frontend/package-lock.json
+
+# Development and Temporary Files
+workspace.md
+agp.py
+USER_RULES.yaml
+*.temp
+*.tmp
+*_temp.*
+*_backup.*
+prompt*.md
+notes*.txt
+*cleanup*.py
+*inventory*.py
+*inventory*.json
+DEVOPS_RULES.md
+PROJECT_CLEANUP_SUMMARY.md
+
+# Development prompts and notes
+structured-prompt.md
+rag_prompt.md
+k8s_agentic_rag_prompt.md
